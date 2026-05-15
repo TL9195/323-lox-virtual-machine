@@ -34,7 +34,7 @@ static void runFile(const char* path, bool disasmOnly) {
 
 static void repl(void) {
     char line[1024];
-    printf("Lox VM  (CPSC 323)  —  type 'exit' to quit\n");
+    printf("Lox VM (CPSC 323) - type 'exit' to quit\n");
     for (;;) {
         printf("> ");
         if (!fgets(line, sizeof(line), stdin)) { printf("\n"); break; }
